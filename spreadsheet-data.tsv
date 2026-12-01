@@ -84,11 +84,8 @@ recruit_benefits_title	福利厚生	【採用ページ】福利厚生セクシ�
 recruit_benefits_text	社会保険完備、交通費支給、昇給年2回、賞与あり	【採用ページ】福利厚生の内容
 recruit_designer_notice_title	デザインスタッフ募集（現在募集停止中）	【採用ページ】デザイナー募集停止案内タイトル
 recruit_designer_notice_text	現在、デザインスタッフの募集は行っておりません。<br>募集再開の予定が決まり次第、当サイトにてご案内いたします。	【採用ページ】デザイナー募集停止案内本文
-recruit_designer_notice_line	※募集に関するお問い合わせは、公式LINEにて受け付けています。	【採用ページ】デザイナー募集停止案内LINE案内
 contact_page_title	お問い合わせ	【お問い合わせページ】ページタイトル
 contact_page_lead	制作のご相談、お見積もりはお気軽にお問い合わせください。	【お問い合わせページ】ページリード文
-contact_line_title	公式LINE	【お問い合わせページ】LINE連絡先タイトル
-contact_line_text	お気軽にご連絡ください。制作のご相談、お見積もりなど承ります。	【お問い合わせページ】LINE連絡先説明
 contact_email_title	メールでのお問い合わせ	【お問い合わせページ】メール連絡先タイトル
 contact_email_text	お問い合わせフォームまたはメールにてご連絡ください。	【お問い合わせページ】メール連絡先説明
 company_name	有限会社Rispondere	【全体】会社名
@@ -97,8 +94,6 @@ company_tel	052-253-5385	【全体】電話番号
 company_contact	担当：川満	【全体】担当者名
 company_email	info@rispondere.co.jp	【全体】メールアドレス（統一版）
 company_business	広告・Web・販促物の制作、運用サポート	【全体】事業内容
-company_line_id	@270wnwwg	【全体】公式LINEアカウントID
-company_line_url	https://line.me/R/ti/p/@270wnwwg	【全体】公式LINEアカウントURL
 logo_url	https://rispondere.github.io/rispondere-website2/images/logo/rispondere-logo-final.png	【全体】ロゴ画像URL（最終版）
 works_image1	https://rispondere.co.jp/images/logo/works_01_recruit.jpg	【トップページ】制作実績画像1（採用バナー制作）
 works_image2	https://rispondere.co.jp/images/logo/works_02_campaign.jpg	【トップページ】制作実績画像2（キャンペーンバナー）
